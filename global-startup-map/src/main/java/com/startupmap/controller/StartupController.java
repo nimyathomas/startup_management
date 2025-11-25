@@ -29,7 +29,7 @@ import org.springframework.security.access.prepost.PreAuthorize;
 import com.startupmap.model.Startup;
 import com.startupmap.repository.StartupRepository;
 
-@CrossOrigin(origins="http://localhost:3000")
+@CrossOrigin(origins="${FRONTEND_URL:http://localhost:3000}")
 @RestController
 @RequestMapping("/api/startups")
 public class StartupController {
